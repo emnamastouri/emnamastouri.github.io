@@ -1,1 +1,0 @@
-import{c as m}from"./part-PUI55UY6.js";m();var f="./carlito-latin-700-normal-MFTCIWR4.woff";var g="./carlito-latin-400-italic-W5ZMLZSV.woff";var d="./carlito-latin-400-normal-WKVLRFFP.woff";var G=[d,f,g];export{G as default};
